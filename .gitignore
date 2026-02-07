@@ -1,0 +1,33 @@
+# ========================
+# .NET / Visual Studio
+# ========================
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+
+# Entity Framework
+*.db
+*.db-shm
+*.db-wal
+
+# ========================
+# Node / Front-end (se usar no futuro)
+# ========================
+node_modules/
+dist/
+build/
+
+# ========================
+# Sistema Operacional
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# Configurações sensíveis
+# ========================
+appsettings.Development.json
